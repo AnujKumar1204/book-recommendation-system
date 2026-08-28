@@ -7,6 +7,11 @@ This system recommends books based on **user reading and rating patterns**.
 
 ---
 
+## 🎥 Demo
+
+![book recommendation Demo](demo.gif)
+
+
 ## 🚀 Features
 - User-based collaborative filtering
 - KNN with cosine similarity
